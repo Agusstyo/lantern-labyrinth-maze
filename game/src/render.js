@@ -728,7 +728,7 @@ export function createRenderer(canvas) {
     drawHud(state, share);
     drawSidebar(state, share);
     drawBanner(state);
-    text('Lantern Labyrinth — light the way out. The map fills as you explore; the gold EXIT is always marked.', FIELD.width / 2, LAYOUT.hintY, 14, PALETTE.muted, 'center');
+    text('Lantern Labyrinth — light the way out; the gold EXIT is always marked.', VIEW.x + VIEW.width / 2, LAYOUT.hintY, 14, PALETTE.muted, 'center');
     if (opts.minimapBig && screen === SCREEN_PLAY) drawBigMap(state, share);
     if (screen === SCREEN_TITLE) drawTitle(state, best, time);
     else if (screen === SCREEN_PAUSED) {
